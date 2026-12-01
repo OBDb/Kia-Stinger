@@ -15,3 +15,13 @@ test_cases:
   response: |-
     778100B62BC06B48000
     778216D2D000080AAAA
+- expected_values:
+    STINGER_BRAKE_LIGHT: 45
+  response: |-
+    778100B62BC06B48000
+    778216D2D010080AAAA
+- expected_values:
+    STINGER_BRAKE_LIGHT: 45
+  response: |-
+    778100B62BC06B48000
+    778216D2D020080AAAA
