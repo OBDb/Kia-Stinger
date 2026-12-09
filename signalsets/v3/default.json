@@ -376,7 +376,7 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E004"}, "freq": 5,
   "signals": [
     {"id": "STINGER_22E004",  "path": "Engine.Unknown", "fmt": {            "len": 8, "max": 100,               "unit": "scalar"  }, "name": "Unknown"},
-    {"id": "STINGER_AUX_SOC", "path": "Battery",        "fmt": {"bix": 320, "len": 8, "max": 100, "nullmin": 0, "unit": "percent" }, "name": "Aux battery state of charge"},
+    {"id": "STINGER_AUX_SOC", "path": "Battery",        "fmt": {"bix": 320, "len": 8, "max": 100, "nullmin": 0, "unit": "percent" }, "name": "Aux battery state of charge", "suggestedMetric": "starterBatteryStateOfCharge"},
     {"id": "STINGER_AUX_SOH", "path": "Battery",        "fmt": {"bix": 328, "len": 8, "max": 100, "nullmin": 0, "unit": "percent" }, "name": "Aux battery state of health"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E005"}, "freq": 2,
