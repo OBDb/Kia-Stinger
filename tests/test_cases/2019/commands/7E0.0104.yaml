@@ -4,10 +4,31 @@ test_cases:
     LOAD_PCT: 0
   response: "000 03 41 04 00 \n7E9 03 41 04 00 "
 - expected_values:
+    LOAD_PCT: 32.94118
+  response: '000 03 41 04 54 '
+- expected_values:
     LOAD_PCT: 16.47059
   response: |-
     00003410427
     7E90341042A
+- expected_values:
+    LOAD_PCT: 11.76471
+  response: "0104\n000 03 41 04 1E "
+- expected_values:
+    LOAD_PCT: 0
+  response: "0104\n7E8 03 41 04 00 "
+- expected_values:
+    LOAD_PCT: 0
+  response: "0104\n7E9 03 41 04 00 "
+- expected_values:
+    LOAD_PCT: 32.15686
+  response: "0104\n7E9 03 41 04 52 "
+- expected_values:
+    LOAD_PCT: 20.39216
+  response: "0104\nSEARCHING...\n000 03 41 04 34 \n7E9 03 41 04 34 "
+- expected_values:
+    LOAD_PCT: 0
+  response: '7E8 03 41 04 00 '
 - expected_values:
     LOAD_PCT: 0
   response: "7E8 03 41 04 00 \n7E9 03 41 04 00 "
@@ -29,7 +50,13 @@ test_cases:
     7E90341045F
 - expected_values:
     LOAD_PCT: 0
+  response: '7E9 03 41 04 00 '
+- expected_values:
+    LOAD_PCT: 0
   response: "7E9 03 41 04 00 \n7E8 03 41 04 00 "
+- expected_values:
+    LOAD_PCT: 11.76471
+  response: '7E9 03 41 04 1E '
 - expected_values:
     LOAD_PCT: 14.11765
   response: |-
